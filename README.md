@@ -1,9 +1,25 @@
 # Шаблон научной статьи НИТУ «МИСиС» (LaTeX)
 
 LaTeX-шаблон статьи для сборника НИТУ «МИСиС»: XeLaTeX, две колонки.  
-Репозиторий: [sadekovlar/misis-article-latex](https://github.com/sadekovlar/misis-article-latex)
+Репозиторий статьи: [kartaevana/misis-article-latex-ak](https://github.com/kartaevana/misis-article-latex-ak). Исходный шаблон: [sadekovlar/misis-article-latex](https://github.com/sadekovlar/misis-article-latex).
 
 Шаблон воспроизводит оформление эталонной статьи. **Параметры вёрстки заданы в `misisarticle.cls`** — в `.tex`-файле остаётся текст и команды титула.
+
+## Данные и воспроизведение эксперимента
+
+[Credit Card Customers (BankChurners)](https://www.kaggle.com/datasets/sakshigoyal7/credit-card-customers) опубликован Sakshi Goyal на Kaggle с лицензией CC0. В репозитории сохранён исходный файл `BankChurners.csv`. В нём 10 127 наблюдений о держателях кредитных карт, включая 1 627 случаев оттока. Исходная метка называется `Attrition_Flag`. Идентификатор `CLIENTNUM` и два выхода стороннего классификатора с префиксом `Naive_Bayes_Classifier` исключаются из признаков.
+
+SHA-256 CSV: `c91b525a2a6755a1b0b80dad1d0d008ca97ec4df34552c8f47ffa12b6184b779`.
+
+Из корня репозитория:
+
+```bash
+python -m pip install numpy pandas scikit-learn==1.7.2
+python churn_experiment.py BankChurners.csv churn_metrics.json
+python churn_stability.py BankChurners.csv churn_stability.json
+```
+
+Первая команда расчёта воспроизводит базовое разбиение, подбор гиперпараметров и калибровку. Вторая проверяет десять новых стратифицированных разбиений с фиксированными настройками и считает пересечение списков леса и бустинга на исходном тесте. PDF статьи доступен в артефактах успешного запуска [Build](https://github.com/kartaevana/misis-article-latex-ak/actions).
 
 ## Быстрый старт
 
@@ -77,7 +93,7 @@ xelatex article.tex && xelatex article.tex
 
 | Файл | Назначение |
 |------|------------|
-| `article.tex` | Пустой шаблон |
+| `article.tex` | Статья о прогнозировании оттока |
 | `misisarticle.cls` | Класс оформления |
 | `example/` | Эталонная статья для проверки класса, в zip для Overleaf не входит |
 | `Makefile` | `make article`, `make example`, `make dist` |
@@ -111,7 +127,7 @@ make example
 # готовый PDF для просмотра: example/build/example.pdf
 ```
 
-Рядом с `example.tex` лежит ссылка `misisarticle.cls` на класс в корне, поэтому команда `\documentclass` такая же, как в шаблоне. PDF шаблона и примера можно скачать из артефактов [GitHub Actions](https://github.com/sadekovlar/misis-article-latex/actions): `article.pdf` и `example.pdf`.
+Рядом с `example.tex` лежит ссылка `misisarticle.cls` на класс в корне, поэтому команда `\documentclass` такая же, как в шаблоне. PDF шаблона и примера можно скачать из артефактов [GitHub Actions](https://github.com/kartaevana/misis-article-latex-ak/actions): `article.pdf` и `example.pdf`.
 
 ## Чек-лист перед сдачей
 
