@@ -84,7 +84,9 @@ Saito и Rehmsmeier~\cite{saito} показали, что при дисбала�
 \end{tabular}
 \end{table}
 
-При отборе 5\% клиентов лес и бустинг обнаружили одинаковое число случаев (рис.~\ref{fig:top}). Доля обнаруженного оттока при лимите 10\% составила 50,0\% для логистической регрессии, 61,0\% для леса и 61,7\% для бустинга. Для бустинга изотоническая калибровка снизила логарифмическую потерю с 0,08105 до 0,07713 (рис.~\ref{fig:cal}). Число попаданий при лимите 10\% сохранилось для всех моделей.
+При отборе 5\% клиентов лес и бустинг обнаружили одинаковое число случаев (рис.~\ref{fig:top}). Доля обнаруженного оттока при лимите 10\% составила 50,0\% для логистической регрессии, 61,0\% для леса и 61,7\% для бустинга. После калибровки число попаданий при лимите 10\% сохранилось для всех моделей.
+
+Логарифмические потери для трёх моделей приведены на рис.~\ref{fig:cal}. Для бустинга изотоническая калибровка снизила логарифмическую потерю с 0,08105 до 0,07713 и показатель Брайера с 0,02264 до 0,02209. Для случайного леса логарифмическая потеря снизилась, а показатель Брайера вырос с 0,03199 до 0,03242. Для логистической регрессии оба способа калибровки увеличили значения обеих метрик.
 
 \begin{figure}[!ht]
 \centering
@@ -116,22 +118,22 @@ Saito и Rehmsmeier~\cite{saito} показали, что при дисбала�
 \renewcommand{\refname}{ЛИТЕРАТУРА}
 \begin{thebibliography}{10}
 \bibitem{alnajjar}
-D. AL-Najjar, N. Al-Rousan, and H. AL-Najjar, \textit{Machine Learning to Develop Credit Card Customer Churn Prediction}, Journal of Theoretical and Applied Electronic Commerce Research, vol.~17, no.~4, pp.~1529--1542, 2022. \url{https://doi.org/10.3390/jtaer17040077}
+AL-Najjar, D. Machine Learning to Develop Credit Card Customer Churn Prediction / D. AL-Najjar, N. Al-Rousan, H. AL-Najjar // Journal of Theoretical and Applied Electronic Commerce Research. — 2022. — Vol.~17, no.~4. — P.~1529--1542. — DOI: \href{https://doi.org/10.3390/jtaer17040077}{10.3390/jtaer17040077}.
 
 \bibitem{cox}
-D. R. Cox, \textit{The Regression Analysis of Binary Sequences}, Journal of the Royal Statistical Society: Series B, vol.~20, no.~2, pp.~215--232, 1958. \url{https://doi.org/10.1111/j.2517-6161.1958.tb00292.x}
+Cox, D. R. The Regression Analysis of Binary Sequences / D. R. Cox // Journal of the Royal Statistical Society: Series B (Methodological). — 1958. — Vol.~20, no.~2. — P.~215--232. — DOI: \href{https://doi.org/10.1111/j.2517-6161.1958.tb00292.x}{10.1111/j.2517-6161.1958.tb00292.x}.
 
 \bibitem{breiman}
-L. Breiman, \textit{Random Forests}, Machine Learning, vol.~45, pp.~5--32, 2001. \url{https://doi.org/10.1023/A:1010933404324}
+Breiman, L. Random Forests / L. Breiman // Machine Learning. — 2001. — Vol.~45. — P.~5--32. — DOI: \href{https://doi.org/10.1023/A:1010933404324}{10.1023/A:1010933404324}.
 
 \bibitem{friedman}
-J. H. Friedman, \textit{Greedy Function Approximation: A Gradient Boosting Machine}, The Annals of Statistics, vol.~29, no.~5, pp.~1189--1232, 2001. \url{https://doi.org/10.1214/aos/1013203451}
+Friedman, J. H. Greedy Function Approximation: A Gradient Boosting Machine / J. H. Friedman // The Annals of Statistics. — 2001. — Vol.~29, no.~5. — P.~1189--1232. — DOI: \href{https://doi.org/10.1214/aos/1013203451}{10.1214/aos/1013203451}.
 
 \bibitem{saito}
-T. Saito and M. Rehmsmeier, \textit{The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets}, PLOS ONE, vol.~10, no.~3, e0118432, 2015. \url{https://doi.org/10.1371/journal.pone.0118432}
+Saito, T. The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets / T. Saito, M. Rehmsmeier // PLOS ONE. — 2015. — Vol.~10, no.~3. — Art.~e0118432. — DOI: \href{https://doi.org/10.1371/journal.pone.0118432}{10.1371/journal.pone.0118432}.
 
 \bibitem{niculescu}
-A. Niculescu-Mizil and R. Caruana, \textit{Predicting Good Probabilities with Supervised Learning}, Proc. ICML, pp.~625--632, 2005. \url{https://doi.org/10.1145/1102351.1102430}
+Niculescu-Mizil, A. Predicting Good Probabilities with Supervised Learning / A. Niculescu-Mizil, R. Caruana // Proceedings of the 22nd International Conference on Machine Learning. — 2005. — P.~625--632. — DOI: \href{https://doi.org/10.1145/1102351.1102430}{10.1145/1102351.1102430}.
 
 \bibitem{antonov}
 Антонов, И. А. Методы машинного обучения для обнаружения вторжений в сетях интернета вещей / И. А. Антонов, М. К. Исаченко // Искусственный интеллект в промышленных, коммерческих, медицинских и финансовых приложениях : сборник статей научно-технологического семинара кафедры «Инженерной кибернетики», Москва, 30 декабря 2023 года. Выпуск 1. — Москва: Национальный исследовательский технологический университет «МИСИС», 2023. — С.~9--15. — \href{https://misis.ru/files/-/1a3a57deb59c39284cba56d0b54bb308/kik_2023.pdf}{Электронная версия}.
@@ -140,7 +142,7 @@ A. Niculescu-Mizil and R. Caruana, \textit{Predicting Good Probabilities with Su
 Личко, Д. А. Разработка стратегии торговли биткоином с использованием методов машинного обучения / Д. А. Личко // Искусственный интеллект в промышленных, коммерческих, медицинских и финансовых приложениях : сборник статей научно-технологического семинара кафедры «Инженерной кибернетики», Москва, 30 декабря 2023 года. Выпуск 1. — Москва: Национальный исследовательский технологический университет «МИСИС», 2023. — С.~151--157. — \href{https://misis.ru/files/-/1a3a57deb59c39284cba56d0b54bb308/kik_2023.pdf}{Электронная версия}.
 
 \bibitem{kaggle}
-S. Goyal, \textit{Credit Card Customers}, Kaggle, набор данных. \url{https://www.kaggle.com/datasets/sakshigoyal7/credit-card-customers}
+Goyal, S. Credit Card Customers : набор данных / S. Goyal // Kaggle. — URL: \url{https://www.kaggle.com/datasets/sakshigoyal7/credit-card-customers} (дата обращения: 19.12.2026).
 \bibitem{repo}
 Картаева, А. Д. Материалы исследования по прогнозированию оттока клиентов кредитных организаций // GitHub. — URL: \url{https://github.com/kartaevana/misis-article-latex-ak} (дата обращения: 19.12.2026).
 \end{thebibliography}
